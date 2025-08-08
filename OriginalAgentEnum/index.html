@@ -1,0 +1,1291 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.6.16">
+    
+    
+      
+        <title>Enum: OriginalAgentEnum - PCDC Data Model</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.7e37652d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../css/custom-style.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="light" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#enum-originalagentenum" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="PCDC Data Model" class="md-header__button md-logo" aria-label="PCDC Data Model" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            PCDC Data Model
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Enum: OriginalAgentEnum
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="PCDC Data Model" class="md-nav__button md-logo" aria-label="PCDC Data Model" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    PCDC Data Model
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Home
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#permissible-values" class="md-nav__link">
+    <span class="md-ellipsis">
+      Permissible Values
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#slots" class="md-nav__link">
+    <span class="md-ellipsis">
+      Slots
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#identifier-and-mapping-information" class="md-nav__link">
+    <span class="md-ellipsis">
+      Identifier and Mapping Information
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Identifier and Mapping Information">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#schema-source" class="md-nav__link">
+    <span class="md-ellipsis">
+      Schema Source
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#linkml-source" class="md-nav__link">
+    <span class="md-ellipsis">
+      LinkML Source
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="enum-originalagentenum">Enum: OriginalAgentEnum</h1>
+<p>URI: <a href="./">OriginalAgentEnum</a></p>
+<h2 id="permissible-values">Permissible Values</h2>
+<table>
+<thead>
+<tr>
+<th>Value</th>
+<th>Meaning</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bendamustine</td>
+<td>ncit:C73261</td>
+<td>A bifunctional mechlorethamine derivative with alkylating and antimetabolite ...</td>
+</tr>
+<tr>
+<td>Bleomycin</td>
+<td>ncit:C313</td>
+<td>A mixture of glycopeptide antineoplastic antibiotics isolated from the bacter...</td>
+</tr>
+<tr>
+<td>Brentuximab Vedotin</td>
+<td>ncit:C66944</td>
+<td>An antibody-drug conjugate (ADC) directed against the tumor necrosis factor (...</td>
+</tr>
+<tr>
+<td>Busulfan</td>
+<td>ncit:C321</td>
+<td>A synthetic derivative of dimethane-sulfonate with antineoplastic and cytotox...</td>
+</tr>
+<tr>
+<td>Carboplatin</td>
+<td>ncit:C1282</td>
+<td>A second-generation platinum compound with a broad spectrum of antineoplastic...</td>
+</tr>
+<tr>
+<td>Carmustine</td>
+<td>ncit:C349</td>
+<td>An antineoplastic nitrosourea</td>
+</tr>
+<tr>
+<td>Cisplatin</td>
+<td>ncit:C376</td>
+<td>An alkylating-like inorganic platinum agent (cis-diamminedichloroplatinum) wi...</td>
+</tr>
+<tr>
+<td>Cyclophosphamide</td>
+<td>ncit:C405</td>
+<td>A synthetic alkylating agent chemically related to the nitrogen mustards with...</td>
+</tr>
+<tr>
+<td>Cytarabine</td>
+<td>ncit:C408</td>
+<td>An antimetabolite analogue of cytidine with a modified sugar moiety (arabinos...</td>
+</tr>
+<tr>
+<td>Dacarbazine</td>
+<td>ncit:C411</td>
+<td>A triazene derivative with antineoplastic activity</td>
+</tr>
+<tr>
+<td>Dexamethasone</td>
+<td>ncit:C422</td>
+<td>A synthetic adrenal corticosteroid with potent anti-inflammatory properties</td>
+</tr>
+<tr>
+<td>Doxorubicin</td>
+<td>ncit:C456</td>
+<td>An anthracycline antibiotic with antineoplastic activity</td>
+</tr>
+<tr>
+<td>Etoposide</td>
+<td>ncit:C491</td>
+<td>A semisynthetic derivative of podophyllotoxin, a substance extracted from the...</td>
+</tr>
+<tr>
+<td>Etoposide Phosphate</td>
+<td>ncit:C1093</td>
+<td>A phosphate salt of a semisynthetic derivative of podophyllotoxin</td>
+</tr>
+<tr>
+<td>Fludarabine</td>
+<td>ncit:C1094</td>
+<td>A fluorinated nucleotide antimetabolite analog of the antiviral agent vidarab...</td>
+</tr>
+<tr>
+<td>Gemcitabine</td>
+<td>ncit:C66876</td>
+<td>A broad-spectrum antimetabolite and deoxycytidine analogue with antineoplasti...</td>
+</tr>
+<tr>
+<td>Ifosfamide</td>
+<td>ncit:C564</td>
+<td>A synthetic analogue of the nitrogen mustard cyclophosphamide with antineopla...</td>
+</tr>
+<tr>
+<td>Melphalan</td>
+<td>ncit:C633</td>
+<td>A phenylalanine derivative of nitrogen mustard with antineoplastic activity</td>
+</tr>
+<tr>
+<td>Methotrexate</td>
+<td>ncit:C642</td>
+<td>An antimetabolite and antifolate agent with antineoplastic and immunosuppress...</td>
+</tr>
+<tr>
+<td>Nitrogen Mustard</td>
+<td>ncit:C62056</td>
+<td>A synthetic agent related to sulphur mustard with antineoplastic and immunosu...</td>
+</tr>
+<tr>
+<td>Nivolumab</td>
+<td>ncit:C68814</td>
+<td>A fully human immunoglobulin (Ig) G4 monoclonal antibody directed against the...</td>
+</tr>
+<tr>
+<td>Pembrolizumab</td>
+<td>ncit:C106432</td>
+<td>A humanized monoclonal immunoglobulin (Ig) G4 antibody directed against human...</td>
+</tr>
+<tr>
+<td>Prednisone</td>
+<td>ncit:C770</td>
+<td>A synthetic glucocorticoid with anti-inflammatory and immunomodulating proper...</td>
+</tr>
+<tr>
+<td>Procarbazine</td>
+<td>ncit:C62072</td>
+<td>A methylhydrazine derivative with antineoplastic and mutagenic activities</td>
+</tr>
+<tr>
+<td>Thiotepa</td>
+<td>ncit:C875</td>
+<td>A polyfunctional, organophosphorus alkylating agent and a stable derivative o...</td>
+</tr>
+<tr>
+<td>Vinblastine</td>
+<td>ncit:C930</td>
+<td>A natural alkaloid isolated from the plant Vinca rosea Linn</td>
+</tr>
+<tr>
+<td>Vincristine</td>
+<td>ncit:C933</td>
+<td>A natural alkaloid isolated from the plant Vinca rosea Linn</td>
+</tr>
+<tr>
+<td>Vinorelbine</td>
+<td>ncit:C1275</td>
+<td>A semisynthetic vinca alkaloid</td>
+</tr>
+<tr>
+<td>Other</td>
+<td>ncit:C17649</td>
+<td>Different than the one(s) previously specified or mentioned</td>
+</tr>
+</tbody>
+</table>
+<h2 id="slots">Slots</h2>
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../original_agent/">original_agent</a></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="identifier-and-mapping-information">Identifier and Mapping Information</h2>
+<h3 id="schema-source">Schema Source</h3>
+<ul>
+<li>from schema: https://example.org/pcdc/schema</li>
+</ul>
+<h2 id="linkml-source">LinkML Source</h2>
+<details>
+<div class="highlight"><pre><span></span><code><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">OriginalAgentEnum</span>
+<span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://example.org/pcdc/schema</span>
+<span class="nt">rank</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">1000</span>
+<span class="nt">permissible_values</span><span class="p">:</span>
+<span class="w">  </span><span class="nt">Bendamustine</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">text</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Bendamustine</span>
+<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">A bifunctional mechlorethamine derivative with alkylating and antimetabolite</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">activities. Although the exact mechanism of action of bendamustine is unknown,</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">this agent appears to alkylate and crosslink macromolecules, resulting in DNA,</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">RNA and protein synthesis inhibition, and eventually the induction of apoptosis.</span>
+<span class="w">    </span><span class="nt">meaning</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ncit:C73261</span>
+<span class="w">    </span><span class="nt">extensions</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">provenance</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">provenance</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span>
+<span class="w">        </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">agent</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">mwatkins</span>
+<span class="w">          </span><span class="nt">entity</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">pcdc.ProtocolTreatmentModifications.original_agent.Bendamustine</span>
+<span class="w">          </span><span class="nt">type</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">authored</span>
+<span class="w">          </span><span class="nt">method</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">script</span>
+<span class="w">          </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Initializing PCDC Data Model LinkML schema.</span>
+<span class="w">          </span><span class="nt">date</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;20250808&#39;</span>
+<span class="w">    </span><span class="nt">annotations</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">sequence_group</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">sequence_group</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;28010777&#39;</span>
+<span class="w">    </span><span class="nt">comments</span><span class="p">:</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">&#39;&#39;</span>
+<span class="w">  </span><span class="nt">Bleomycin</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">text</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Bleomycin</span>
+<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">A mixture of glycopeptide antineoplastic antibiotics isolated from</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">the bacterium Streptomyces verticillus. Bleomycin forms complexes with iron</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">that reduce molecular oxygen to superoxide and hydroxyl radicals which cause</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">single- and double-stranded breaks in DNA; these reactive oxygen species also</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">induce lipid peroxidation, carbohydrate oxidation, and alterations in prostaglandin</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">synthesis and degradation.</span>
+<span class="w">    </span><span class="nt">meaning</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ncit:C313</span>
+<span class="w">    </span><span class="nt">extensions</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">provenance</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">provenance</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span>
+<span class="w">        </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">agent</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">mwatkins</span>
+<span class="w">          </span><span class="nt">entity</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">pcdc.ProtocolTreatmentModifications.original_agent.Bleomycin</span>
+<span class="w">          </span><span class="nt">type</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">authored</span>
+<span class="w">          </span><span class="nt">method</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">script</span>
+<span class="w">          </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Initializing PCDC Data Model LinkML schema.</span>
+<span class="w">          </span><span class="nt">date</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;20250808&#39;</span>
+<span class="w">    </span><span class="nt">annotations</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">sequence_group</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">sequence_group</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;28010777&#39;</span>
+<span class="w">    </span><span class="nt">comments</span><span class="p">:</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">&#39;&#39;</span>
+<span class="w">  </span><span class="nt">Brentuximab Vedotin</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">text</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Brentuximab Vedotin</span>
+<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">An antibody-drug conjugate (ADC) directed against the tumor necrosis</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">factor (TNF) receptor CD30 with potential antineoplastic activity. Brentuximab</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">vedotin is generated by conjugating the chimeric anti-CD30 monoclonal antibody</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">SGN-30 to the cytotoxic agent monomethyl auristatin E (MMAE) via a valine-citrulline</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">peptide linker. Upon administration and internalization by CD30-positive tumor</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">cells, brentuximab vedotin undergoes enzymatic cleavage, releasing MMAE into</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">the cytosol; MMAE binds to tubulin and inhibits tubulin polymerization, which</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">may result in G2/M phase arrest and tumor cell apoptosis. Transiently activated</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">during lymphocyte activation, CD30 (tumor necrosis factor receptor superfamily,</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">member 8;TNFRSF8) may be constitutively expressed in hematologic malignancies</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">including Hodgkin lymphoma and some T-cell non-Hodgkin lymphomas. The linkage</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">system in brentuximab vedotin is highly stable in plasma, resulting in cytotoxic</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">specificity for CD30-positive cells.</span>
+<span class="w">    </span><span class="nt">meaning</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ncit:C66944</span>
+<span class="w">    </span><span class="nt">extensions</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">provenance</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">provenance</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span>
+<span class="w">        </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">agent</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">mwatkins</span>
+<span class="w">          </span><span class="nt">entity</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">pcdc.ProtocolTreatmentModifications.original_agent.Brentuximab Vedotin</span>
+<span class="w">          </span><span class="nt">type</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">authored</span>
+<span class="w">          </span><span class="nt">method</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">script</span>
+<span class="w">          </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Initializing PCDC Data Model LinkML schema.</span>
+<span class="w">          </span><span class="nt">date</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;20250808&#39;</span>
+<span class="w">    </span><span class="nt">annotations</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">sequence_group</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">sequence_group</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;28010777&#39;</span>
+<span class="w">    </span><span class="nt">comments</span><span class="p">:</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">&#39;&#39;</span>
+<span class="w">  </span><span class="nt">Busulfan</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">text</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Busulfan</span>
+<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">A synthetic derivative of dimethane-sulfonate with antineoplastic</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">and cytotoxic properties. Although its mechanism of action is not fully understood,</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">busulfan appears to act through the alkylation of DNA. Following systemic absorption</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">of busulfan, carbonium ions are formed, resulting in DNA alkylation and DNA</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">breaks and inhibition of DNA replication and RNA transcription. (NCI04)</span>
+<span class="w">    </span><span class="nt">meaning</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ncit:C321</span>
+<span class="w">    </span><span class="nt">extensions</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">provenance</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">provenance</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span>
+<span class="w">        </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">agent</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">mwatkins</span>
+<span class="w">          </span><span class="nt">entity</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">pcdc.ProtocolTreatmentModifications.original_agent.Busulfan</span>
+<span class="w">          </span><span class="nt">type</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">authored</span>
+<span class="w">          </span><span class="nt">method</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">script</span>
+<span class="w">          </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Initializing PCDC Data Model LinkML schema.</span>
+<span class="w">          </span><span class="nt">date</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;20250808&#39;</span>
+<span class="w">    </span><span class="nt">annotations</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">sequence_group</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">sequence_group</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;28010777&#39;</span>
+<span class="w">    </span><span class="nt">comments</span><span class="p">:</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">&#39;&#39;</span>
+<span class="w">  </span><span class="nt">Carboplatin</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">text</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Carboplatin</span>
+<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">A second-generation platinum compound with a broad spectrum of antineoplastic</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">properties. Carboplatin contains a platinum atom complexed with two ammonia</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">groups and a cyclobutane-dicarboxyl residue. This agent is activated intracellularly</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">to form reactive platinum complexes that bind to nucleophilic groups such as</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">GC-rich sites in DNA, thereby inducing intrastrand and interstrand DNA cross-links,</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">as well as DNA-protein cross-links. These carboplatin-induced DNA and protein</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">effects result in apoptosis and cell growth inhibition. This agent possesses</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">tumoricidal activity similar to that of its parent compound, cisplatin, but</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">is more stable and less toxic. (NCI04)</span>
+<span class="w">    </span><span class="nt">meaning</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ncit:C1282</span>
+<span class="w">    </span><span class="nt">extensions</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">provenance</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">provenance</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span>
+<span class="w">        </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">agent</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">mwatkins</span>
+<span class="w">          </span><span class="nt">entity</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">pcdc.ProtocolTreatmentModifications.original_agent.Carboplatin</span>
+<span class="w">          </span><span class="nt">type</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">authored</span>
+<span class="w">          </span><span class="nt">method</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">script</span>
+<span class="w">          </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Initializing PCDC Data Model LinkML schema.</span>
+<span class="w">          </span><span class="nt">date</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;20250808&#39;</span>
+<span class="w">    </span><span class="nt">annotations</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">sequence_group</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">sequence_group</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;28010777&#39;</span>
+<span class="w">    </span><span class="nt">comments</span><span class="p">:</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">&#39;&#39;</span>
+<span class="w">  </span><span class="nt">Carmustine</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">text</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Carmustine</span>
+<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">An antineoplastic nitrosourea. Carmustine alkylates and cross-links</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">DNA during all phases of the cell cycle, resulting in disruption of DNA function,</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">cell cycle arrest, and apoptosis. This agent also carbamoylates proteins, including</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">DNA repair enzymes, resulting in an enhanced cytotoxic effect. Carmustine is</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">highly lipophilic and crosses the blood-brain barrier readily. (NCI04)</span>
+<span class="w">    </span><span class="nt">meaning</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ncit:C349</span>
+<span class="w">    </span><span class="nt">extensions</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">provenance</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">provenance</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span>
+<span class="w">        </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">agent</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">mwatkins</span>
+<span class="w">          </span><span class="nt">entity</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">pcdc.ProtocolTreatmentModifications.original_agent.Carmustine</span>
+<span class="w">          </span><span class="nt">type</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">authored</span>
+<span class="w">          </span><span class="nt">method</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">script</span>
+<span class="w">          </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Initializing PCDC Data Model LinkML schema.</span>
+<span class="w">          </span><span class="nt">date</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;20250808&#39;</span>
+<span class="w">    </span><span class="nt">annotations</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">sequence_group</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">sequence_group</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;28010777&#39;</span>
+<span class="w">    </span><span class="nt">comments</span><span class="p">:</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">&#39;&#39;</span>
+<span class="w">  </span><span class="nt">Cisplatin</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">text</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Cisplatin</span>
+<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">An alkylating-like inorganic platinum agent (cis-diamminedichloroplatinum)</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">with antineoplastic activity. Cisplatin forms highly reactive, charged, platinum</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">complexes which bind to nucleophilic groups such as GC-rich sites in DNA inducing</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">intrastrand and interstrand DNA cross-links, as well as DNA-protein cross-links.</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">These cross-links result in apoptosis and cell growth inhibition.</span>
+<span class="w">    </span><span class="nt">meaning</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ncit:C376</span>
+<span class="w">    </span><span class="nt">extensions</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">provenance</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">provenance</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span>
+<span class="w">        </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">agent</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">mwatkins</span>
+<span class="w">          </span><span class="nt">entity</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">pcdc.ProtocolTreatmentModifications.original_agent.Cisplatin</span>
+<span class="w">          </span><span class="nt">type</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">authored</span>
+<span class="w">          </span><span class="nt">method</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">script</span>
+<span class="w">          </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Initializing PCDC Data Model LinkML schema.</span>
+<span class="w">          </span><span class="nt">date</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;20250808&#39;</span>
+<span class="w">    </span><span class="nt">annotations</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">sequence_group</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">sequence_group</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;28010777&#39;</span>
+<span class="w">    </span><span class="nt">comments</span><span class="p">:</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">&#39;&#39;</span>
+<span class="w">  </span><span class="nt">Cyclophosphamide</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">text</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Cyclophosphamide</span>
+<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">A synthetic alkylating agent chemically related to the nitrogen mustards</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">with antineoplastic and immunosuppressive activities. In the liver, cyclophosphamide</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">is converted to the active metabolites aldophosphamide and phosphoramide mustard,</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">which bind to DNA, thereby inhibiting DNA replication and initiating cell death.</span>
+<span class="w">    </span><span class="nt">meaning</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ncit:C405</span>
+<span class="w">    </span><span class="nt">extensions</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">provenance</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">provenance</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span>
+<span class="w">        </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">agent</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">mwatkins</span>
+<span class="w">          </span><span class="nt">entity</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">pcdc.ProtocolTreatmentModifications.original_agent.Cyclophosphamide</span>
+<span class="w">          </span><span class="nt">type</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">authored</span>
+<span class="w">          </span><span class="nt">method</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">script</span>
+<span class="w">          </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Initializing PCDC Data Model LinkML schema.</span>
+<span class="w">          </span><span class="nt">date</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;20250808&#39;</span>
+<span class="w">    </span><span class="nt">annotations</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">sequence_group</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">sequence_group</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;28010777&#39;</span>
+<span class="w">    </span><span class="nt">comments</span><span class="p">:</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">&#39;&#39;</span>
+<span class="w">  </span><span class="nt">Cytarabine</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">text</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Cytarabine</span>
+<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">An antimetabolite analogue of cytidine with a modified sugar moiety</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">(arabinose instead of ribose). Cytarabine is converted to the triphosphate form</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">within the cell and then competes with cytidine for incorporation into DNA.</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">Because the arabinose sugar sterically hinders the rotation of the molecule</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">within DNA, DNA replication ceases, specifically during the S phase of the cell</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">cycle. This agent also inhibits DNA polymerase, resulting in a decrease in DNA</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">replication and repair. (NCI04)</span>
+<span class="w">    </span><span class="nt">meaning</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ncit:C408</span>
+<span class="w">    </span><span class="nt">extensions</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">provenance</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">provenance</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span>
+<span class="w">        </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">agent</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">mwatkins</span>
+<span class="w">          </span><span class="nt">entity</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">pcdc.ProtocolTreatmentModifications.original_agent.Cytarabine</span>
+<span class="w">          </span><span class="nt">type</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">authored</span>
+<span class="w">          </span><span class="nt">method</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">script</span>
+<span class="w">          </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Initializing PCDC Data Model LinkML schema.</span>
+<span class="w">          </span><span class="nt">date</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;20250808&#39;</span>
+<span class="w">    </span><span class="nt">annotations</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">sequence_group</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">sequence_group</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;28010777&#39;</span>
+<span class="w">    </span><span class="nt">comments</span><span class="p">:</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">&#39;&#39;</span>
+<span class="w">  </span><span class="nt">Dacarbazine</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">text</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Dacarbazine</span>
+<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">A triazene derivative with antineoplastic activity. Dacarbazine alkylates</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">and cross-links DNA during all phases of the cell cycle, resulting in disruption</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">of DNA function, cell cycle arrest, and apoptosis. (NCI04)</span>
+<span class="w">    </span><span class="nt">meaning</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ncit:C411</span>
+<span class="w">    </span><span class="nt">extensions</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">provenance</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">provenance</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span>
+<span class="w">        </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">agent</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">mwatkins</span>
+<span class="w">          </span><span class="nt">entity</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">pcdc.ProtocolTreatmentModifications.original_agent.Dacarbazine</span>
+<span class="w">          </span><span class="nt">type</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">authored</span>
+<span class="w">          </span><span class="nt">method</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">script</span>
+<span class="w">          </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Initializing PCDC Data Model LinkML schema.</span>
+<span class="w">          </span><span class="nt">date</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;20250808&#39;</span>
+<span class="w">    </span><span class="nt">annotations</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">sequence_group</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">sequence_group</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;28010777&#39;</span>
+<span class="w">    </span><span class="nt">comments</span><span class="p">:</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">&#39;&#39;</span>
+<span class="w">  </span><span class="nt">Dexamethasone</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">text</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Dexamethasone</span>
+<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">A synthetic adrenal corticosteroid with potent anti-inflammatory</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">properties. In addition to binding to specific nuclear steroid receptors, dexamethasone</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">also interferes with NF-kB activation and apoptotic pathways. This agent lacks</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">the salt-retaining properties of other related adrenal hormones. (NCI04)</span>
+<span class="w">    </span><span class="nt">meaning</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ncit:C422</span>
+<span class="w">    </span><span class="nt">extensions</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">provenance</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">provenance</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span>
+<span class="w">        </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">agent</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">mwatkins</span>
+<span class="w">          </span><span class="nt">entity</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">pcdc.ProtocolTreatmentModifications.original_agent.Dexamethasone</span>
+<span class="w">          </span><span class="nt">type</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">authored</span>
+<span class="w">          </span><span class="nt">method</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">script</span>
+<span class="w">          </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Initializing PCDC Data Model LinkML schema.</span>
+<span class="w">          </span><span class="nt">date</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;20250808&#39;</span>
+<span class="w">    </span><span class="nt">annotations</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">sequence_group</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">sequence_group</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;28010777&#39;</span>
+<span class="w">    </span><span class="nt">comments</span><span class="p">:</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">&#39;&#39;</span>
+<span class="w">  </span><span class="nt">Doxorubicin</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">text</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Doxorubicin</span>
+<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">An anthracycline antibiotic with antineoplastic activity. Doxorubicin,</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">isolated from the bacterium Streptomyces peucetius var. caesius, is the hydroxylated</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">congener of daunorubicin. Doxorubicin intercalates between base pairs in the</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">DNA helix, thereby preventing DNA replication and ultimately inhibiting protein</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">synthesis. Additionally, doxorubicin inhibits topoisomerase II which results</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">in an increased and stabilized cleavable enzyme-DNA linked complex during DNA</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">replication and subsequently prevents the ligation of the nucleotide strand</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">after double-strand breakage. Doxorubicin also forms oxygen free radicals resulting</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">in cytotoxicity secondary to lipid peroxidation of cell membrane lipids; the</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">formation of oxygen free radicals also contributes to the toxicity of the anthracycline</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">antibiotics, namely the cardiac and cutaneous vascular effects.</span>
+<span class="w">    </span><span class="nt">meaning</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ncit:C456</span>
+<span class="w">    </span><span class="nt">extensions</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">provenance</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">provenance</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span>
+<span class="w">        </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">agent</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">mwatkins</span>
+<span class="w">          </span><span class="nt">entity</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">pcdc.ProtocolTreatmentModifications.original_agent.Doxorubicin</span>
+<span class="w">          </span><span class="nt">type</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">authored</span>
+<span class="w">          </span><span class="nt">method</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">script</span>
+<span class="w">          </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Initializing PCDC Data Model LinkML schema.</span>
+<span class="w">          </span><span class="nt">date</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;20250808&#39;</span>
+<span class="w">    </span><span class="nt">annotations</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">sequence_group</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">sequence_group</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;28010777&#39;</span>
+<span class="w">    </span><span class="nt">comments</span><span class="p">:</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">&#39;&#39;</span>
+<span class="w">  </span><span class="nt">Etoposide</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">text</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Etoposide</span>
+<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">A semisynthetic derivative of podophyllotoxin, a substance extracted</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">from the mandrake root Podophyllum peltatum. Possessing potent antineoplastic</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">properties, etoposide binds to and inhibits topoisomerase II and its function</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">in ligating cleaved DNA molecules, resulting in the accumulation of single-</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">or double-strand DNA breaks, the inhibition of DNA replication and transcription,</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">and apoptotic cell death. Etoposide acts primarily in the G2 and S phases of</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">the cell cycle. (NCI04)</span>
+<span class="w">    </span><span class="nt">meaning</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ncit:C491</span>
+<span class="w">    </span><span class="nt">extensions</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">provenance</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">provenance</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span>
+<span class="w">        </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">agent</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">mwatkins</span>
+<span class="w">          </span><span class="nt">entity</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">pcdc.ProtocolTreatmentModifications.original_agent.Etoposide</span>
+<span class="w">          </span><span class="nt">type</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">authored</span>
+<span class="w">          </span><span class="nt">method</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">script</span>
+<span class="w">          </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Initializing PCDC Data Model LinkML schema.</span>
+<span class="w">          </span><span class="nt">date</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;20250808&#39;</span>
+<span class="w">    </span><span class="nt">annotations</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">sequence_group</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">sequence_group</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;28010777&#39;</span>
+<span class="w">    </span><span class="nt">comments</span><span class="p">:</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">&#39;&#39;</span>
+<span class="w">  </span><span class="nt">Etoposide Phosphate</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">text</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Etoposide Phosphate</span>
+<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">A phosphate salt of a semisynthetic derivative of podophyllotoxin.</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">Etoposide binds to the enzyme topoisomerase II, inducing double-strand DNA breaks,</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">inhibiting DNA repair, and resulting in decreased DNA synthesis and tumor cell</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">proliferation. Cells in the S and G2 phases of the cell cycle are most sensitive</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">to this agent. (NCI04)</span>
+<span class="w">    </span><span class="nt">meaning</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ncit:C1093</span>
+<span class="w">    </span><span class="nt">extensions</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">provenance</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">provenance</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span>
+<span class="w">        </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">agent</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">mwatkins</span>
+<span class="w">          </span><span class="nt">entity</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">pcdc.ProtocolTreatmentModifications.original_agent.Etoposide Phosphate</span>
+<span class="w">          </span><span class="nt">type</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">authored</span>
+<span class="w">          </span><span class="nt">method</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">script</span>
+<span class="w">          </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Initializing PCDC Data Model LinkML schema.</span>
+<span class="w">          </span><span class="nt">date</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;20250808&#39;</span>
+<span class="w">    </span><span class="nt">annotations</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">sequence_group</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">sequence_group</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;28010777&#39;</span>
+<span class="w">    </span><span class="nt">comments</span><span class="p">:</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">&#39;&#39;</span>
+<span class="w">  </span><span class="nt">Fludarabine</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">text</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Fludarabine</span>
+<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">A fluorinated nucleotide antimetabolite analog of the antiviral agent</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">vidarabine (ara-A) with antineoplastic activity. Administered parenterally as</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">a phosphate salt, fludarabine phosphate is rapidly dephosphorylated to 2-fluoro-ara-A</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">and then phosphorylated intracellularly by deoxycytidine kinase to the active</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">triphosphate, 2-fluoro-ara-ATP. This metabolite may inhibit DNA polymerase alpha,</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">ribonucleotide reductase and DNA primase, thereby interrupting DNA synthesis</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">and inhibiting tumor cell growth. (NCI04)</span>
+<span class="w">    </span><span class="nt">meaning</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ncit:C1094</span>
+<span class="w">    </span><span class="nt">extensions</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">provenance</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">provenance</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span>
+<span class="w">        </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">agent</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">mwatkins</span>
+<span class="w">          </span><span class="nt">entity</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">pcdc.ProtocolTreatmentModifications.original_agent.Fludarabine</span>
+<span class="w">          </span><span class="nt">type</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">authored</span>
+<span class="w">          </span><span class="nt">method</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">script</span>
+<span class="w">          </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Initializing PCDC Data Model LinkML schema.</span>
+<span class="w">          </span><span class="nt">date</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;20250808&#39;</span>
+<span class="w">    </span><span class="nt">annotations</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">sequence_group</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">sequence_group</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;28010777&#39;</span>
+<span class="w">    </span><span class="nt">comments</span><span class="p">:</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">&#39;&#39;</span>
+<span class="w">  </span><span class="nt">Gemcitabine</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">text</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Gemcitabine</span>
+<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">A broad-spectrum antimetabolite and deoxycytidine analogue with antineoplastic</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">activity. Upon administration, gemcitabine is converted into the active metabolites</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">difluorodeoxycytidine diphosphate (dFdCDP) and difluorodeoxycytidine triphosphate</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">(dFdCTP) by deoxycytidine kinase. dFdCTP competes with deoxycytidine triphosphate</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">(dCTP) and is incorporated into DNA. This locks DNA polymerase thereby resulting</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">in &quot;masked termination&quot; during DNA replication. On the other hand, dFdCDP inhibits</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">ribonucleotide reductase, thereby decreasing the deoxynucleotide pool available</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">for DNA synthesis. The reduction in the intracellular concentration of dCTP</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">potentiates the incorporation of dFdCTP into DNA.</span>
+<span class="w">    </span><span class="nt">meaning</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ncit:C66876</span>
+<span class="w">    </span><span class="nt">extensions</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">provenance</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">provenance</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span>
+<span class="w">        </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">agent</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">mwatkins</span>
+<span class="w">          </span><span class="nt">entity</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">pcdc.ProtocolTreatmentModifications.original_agent.Gemcitabine</span>
+<span class="w">          </span><span class="nt">type</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">authored</span>
+<span class="w">          </span><span class="nt">method</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">script</span>
+<span class="w">          </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Initializing PCDC Data Model LinkML schema.</span>
+<span class="w">          </span><span class="nt">date</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;20250808&#39;</span>
+<span class="w">    </span><span class="nt">annotations</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">sequence_group</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">sequence_group</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;28010777&#39;</span>
+<span class="w">    </span><span class="nt">comments</span><span class="p">:</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">&#39;&#39;</span>
+<span class="w">  </span><span class="nt">Ifosfamide</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">text</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Ifosfamide</span>
+<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">A synthetic analogue of the nitrogen mustard cyclophosphamide with</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">antineoplastic activity. Ifosfamide alkylates and forms DNA crosslinks, thereby</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">preventing DNA strand separation and DNA replication. This agent is a prodrug</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">that must be activated through hydroxylation by hepatic microsomal enzymes.</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">(NCI04)</span>
+<span class="w">    </span><span class="nt">meaning</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ncit:C564</span>
+<span class="w">    </span><span class="nt">extensions</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">provenance</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">provenance</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span>
+<span class="w">        </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">agent</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">mwatkins</span>
+<span class="w">          </span><span class="nt">entity</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">pcdc.ProtocolTreatmentModifications.original_agent.Ifosfamide</span>
+<span class="w">          </span><span class="nt">type</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">authored</span>
+<span class="w">          </span><span class="nt">method</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">script</span>
+<span class="w">          </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Initializing PCDC Data Model LinkML schema.</span>
+<span class="w">          </span><span class="nt">date</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;20250808&#39;</span>
+<span class="w">    </span><span class="nt">annotations</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">sequence_group</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">sequence_group</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;28010777&#39;</span>
+<span class="w">    </span><span class="nt">comments</span><span class="p">:</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">&#39;&#39;</span>
+<span class="w">  </span><span class="nt">Melphalan</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">text</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Melphalan</span>
+<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">A phenylalanine derivative of nitrogen mustard with antineoplastic</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">activity. Melphalan alkylates DNA at the N7 position of guanine and induces</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">DNA inter-strand cross-linkages, resulting in the inhibition of DNA and RNA</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">synthesis and cytotoxicity against both dividing and non-dividing tumor cells.</span>
+<span class="w">    </span><span class="nt">meaning</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ncit:C633</span>
+<span class="w">    </span><span class="nt">extensions</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">provenance</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">provenance</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span>
+<span class="w">        </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">agent</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">mwatkins</span>
+<span class="w">          </span><span class="nt">entity</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">pcdc.ProtocolTreatmentModifications.original_agent.Melphalan</span>
+<span class="w">          </span><span class="nt">type</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">authored</span>
+<span class="w">          </span><span class="nt">method</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">script</span>
+<span class="w">          </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Initializing PCDC Data Model LinkML schema.</span>
+<span class="w">          </span><span class="nt">date</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;20250808&#39;</span>
+<span class="w">    </span><span class="nt">annotations</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">sequence_group</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">sequence_group</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;28010777&#39;</span>
+<span class="w">    </span><span class="nt">comments</span><span class="p">:</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">&#39;&#39;</span>
+<span class="w">  </span><span class="nt">Methotrexate</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">text</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Methotrexate</span>
+<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">An antimetabolite and antifolate agent with antineoplastic and immunosuppressant</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">activities. Methotrexate binds to and inhibits the enzyme dihydrofolate reductase,</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">resulting in inhibition of purine nucleotide and thymidylate synthesis and,</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">subsequently, inhibition of DNA and RNA syntheses. Methotrexate also exhibits</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">potent immunosuppressant activity although the mechanism(s) of actions is unclear.</span>
+<span class="w">    </span><span class="nt">meaning</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ncit:C642</span>
+<span class="w">    </span><span class="nt">extensions</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">provenance</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">provenance</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span>
+<span class="w">        </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">agent</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">mwatkins</span>
+<span class="w">          </span><span class="nt">entity</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">pcdc.ProtocolTreatmentModifications.original_agent.Methotrexate</span>
+<span class="w">          </span><span class="nt">type</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">authored</span>
+<span class="w">          </span><span class="nt">method</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">script</span>
+<span class="w">          </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Initializing PCDC Data Model LinkML schema.</span>
+<span class="w">          </span><span class="nt">date</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;20250808&#39;</span>
+<span class="w">    </span><span class="nt">annotations</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">sequence_group</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">sequence_group</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;28010777&#39;</span>
+<span class="w">    </span><span class="nt">comments</span><span class="p">:</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">&#39;&#39;</span>
+<span class="w">  </span><span class="nt">Nitrogen Mustard</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">text</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Nitrogen Mustard</span>
+<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">A synthetic agent related to sulphur mustard with antineoplastic</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">and immunosuppressive properties. Nitrogen mustard (a member of a family of</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">chemotherapy agents including cyclophosphamide and chlorambucil) is an irritant</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">and carcinogenic agent metabolized to a highly reactive ethylene immonium derivative;</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">the ethylene immonium derivative alkylates DNA and inhibits DNA replication.</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">This agent also exhibits lympholytic properties. (NCI04)</span>
+<span class="w">    </span><span class="nt">meaning</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ncit:C62056</span>
+<span class="w">    </span><span class="nt">extensions</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">provenance</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">provenance</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span>
+<span class="w">        </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">agent</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">mwatkins</span>
+<span class="w">          </span><span class="nt">entity</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">pcdc.ProtocolTreatmentModifications.original_agent.Nitrogen Mustard</span>
+<span class="w">          </span><span class="nt">type</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">authored</span>
+<span class="w">          </span><span class="nt">method</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">script</span>
+<span class="w">          </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Initializing PCDC Data Model LinkML schema.</span>
+<span class="w">          </span><span class="nt">date</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;20250808&#39;</span>
+<span class="w">    </span><span class="nt">annotations</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">sequence_group</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">sequence_group</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;28010777&#39;</span>
+<span class="w">    </span><span class="nt">comments</span><span class="p">:</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">&#39;&#39;</span>
+<span class="w">  </span><span class="nt">Nivolumab</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">text</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Nivolumab</span>
+<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">A fully human immunoglobulin (Ig) G4 monoclonal antibody directed</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">against the negative immunoregulatory human cell surface receptor programmed</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">death-1 (PD-1, PCD-1) with immune checkpoint inhibitory and antineoplastic activities.</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">Upon administration, nivolumab binds to and blocks the activation of PD-1, an</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">immunoglobulin superfamily (IgSF) transmembrane protein, by its ligands programmed</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">cell death ligand 1 (PD-L1), which is overexpressed on certain cancer cells,</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">and programmed cell death ligand 2 (PD-L2), which is primarily expressed on</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">antigen-presenting cells (APCs). This results in the activation of T-cells and</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">cell-mediated immune responses against tumor cells. Activated PD-1 negatively</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">regulates T-cell activation and plays a key role in tumor evasion from host</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">immunity.</span>
+<span class="w">    </span><span class="nt">meaning</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ncit:C68814</span>
+<span class="w">    </span><span class="nt">extensions</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">provenance</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">provenance</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span>
+<span class="w">        </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">agent</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">mwatkins</span>
+<span class="w">          </span><span class="nt">entity</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">pcdc.ProtocolTreatmentModifications.original_agent.Nivolumab</span>
+<span class="w">          </span><span class="nt">type</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">authored</span>
+<span class="w">          </span><span class="nt">method</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">script</span>
+<span class="w">          </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Initializing PCDC Data Model LinkML schema.</span>
+<span class="w">          </span><span class="nt">date</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;20250808&#39;</span>
+<span class="w">    </span><span class="nt">annotations</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">sequence_group</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">sequence_group</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;28010777&#39;</span>
+<span class="w">    </span><span class="nt">comments</span><span class="p">:</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">&#39;&#39;</span>
+<span class="w">  </span><span class="nt">Pembrolizumab</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">text</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Pembrolizumab</span>
+<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">A humanized monoclonal immunoglobulin (Ig) G4 antibody directed against</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">human cell surface receptor PD-1 (programmed death-1 or programmed cell death-1)</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">with potential immune checkpoint inhibitory and antineoplastic activities. Upon</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">administration, pembrolizumab binds to PD-1, an inhibitory signaling receptor</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">expressed on the surface of activated T cells, and blocks the binding to and</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">activation of PD-1 by its ligands, which results in the activation of T-cell-mediated</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">immune responses against tumor cells. The ligands for PD-1 include programmed</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">cell death ligand 1 (PD-L1), overexpressed on certain cancer cells, and programmed</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">cell death ligand 2 (PD-L2), which is primarily expressed on APCs. Activated</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">PD-1 negatively regulates T-cell activation and plays a key role in in tumor</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">evasion from host immunity.</span>
+<span class="w">    </span><span class="nt">meaning</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ncit:C106432</span>
+<span class="w">    </span><span class="nt">extensions</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">provenance</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">provenance</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span>
+<span class="w">        </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">agent</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">mwatkins</span>
+<span class="w">          </span><span class="nt">entity</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">pcdc.ProtocolTreatmentModifications.original_agent.Pembrolizumab</span>
+<span class="w">          </span><span class="nt">type</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">authored</span>
+<span class="w">          </span><span class="nt">method</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">script</span>
+<span class="w">          </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Initializing PCDC Data Model LinkML schema.</span>
+<span class="w">          </span><span class="nt">date</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;20250808&#39;</span>
+<span class="w">    </span><span class="nt">annotations</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">sequence_group</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">sequence_group</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;28010777&#39;</span>
+<span class="w">    </span><span class="nt">comments</span><span class="p">:</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">&#39;&#39;</span>
+<span class="w">  </span><span class="nt">Prednisone</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">text</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Prednisone</span>
+<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">A synthetic glucocorticoid with anti-inflammatory and immunomodulating</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">properties. After cell surface receptor attachment and cell entry, prednisone</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">enters the nucleus where it binds to and activates specific nuclear receptors,</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">resulting in an altered gene expression and inhibition of proinflammatory cytokine</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">production. This agent also decreases the number of circulating lymphocytes,</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">induces cell differentiation, and stimulates apoptosis in sensitive tumor cell</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">populations.</span>
+<span class="w">    </span><span class="nt">meaning</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ncit:C770</span>
+<span class="w">    </span><span class="nt">extensions</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">provenance</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">provenance</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span>
+<span class="w">        </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">agent</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">mwatkins</span>
+<span class="w">          </span><span class="nt">entity</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">pcdc.ProtocolTreatmentModifications.original_agent.Prednisone</span>
+<span class="w">          </span><span class="nt">type</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">authored</span>
+<span class="w">          </span><span class="nt">method</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">script</span>
+<span class="w">          </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Initializing PCDC Data Model LinkML schema.</span>
+<span class="w">          </span><span class="nt">date</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;20250808&#39;</span>
+<span class="w">    </span><span class="nt">annotations</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">sequence_group</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">sequence_group</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;28010777&#39;</span>
+<span class="w">    </span><span class="nt">comments</span><span class="p">:</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">&#39;&#39;</span>
+<span class="w">  </span><span class="nt">Procarbazine</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">text</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Procarbazine</span>
+<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">A methylhydrazine derivative with antineoplastic and mutagenic activities.</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">Although the exact mode of cytotoxicity has not been elucidated, procarbazine,</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">after metabolic activation, appears to inhibit the trans-methylation of methionine</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">into transfer RNA (t-RNA), thereby preventing protein synthesis and consequently</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">DNA and RNA synthesis. This agent may also undergo auto-oxidation, resulting</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">in the formation of cytotoxic free radicals which damage DNA through an alkylation</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">reaction.</span>
+<span class="w">    </span><span class="nt">meaning</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ncit:C62072</span>
+<span class="w">    </span><span class="nt">extensions</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">provenance</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">provenance</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span>
+<span class="w">        </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">agent</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">mwatkins</span>
+<span class="w">          </span><span class="nt">entity</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">pcdc.ProtocolTreatmentModifications.original_agent.Procarbazine</span>
+<span class="w">          </span><span class="nt">type</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">authored</span>
+<span class="w">          </span><span class="nt">method</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">script</span>
+<span class="w">          </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Initializing PCDC Data Model LinkML schema.</span>
+<span class="w">          </span><span class="nt">date</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;20250808&#39;</span>
+<span class="w">    </span><span class="nt">annotations</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">sequence_group</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">sequence_group</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;28010777&#39;</span>
+<span class="w">    </span><span class="nt">comments</span><span class="p">:</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">&#39;&#39;</span>
+<span class="w">  </span><span class="nt">Thiotepa</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">text</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Thiotepa</span>
+<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">A polyfunctional, organophosphorus alkylating agent and a stable</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">derivative of N,N&#39;,N&#39;&#39;-triethylenephosphoramide (TEPA), with antineoplastic</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">activity. Upon administration, thiotepa is converted into highly reactive ethylenimine</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">groups, which covalently bind to nucleophilic groups in DNA and demonstrate</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">a preference for the N7 position of guanine bases. This induces crosslinking</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">of alkylated guanine bases in double-stranded DNA, interferes with both DNA</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">replication and cell division, and results in both the induction of apoptosis</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">and the inhibition of cell growth.</span>
+<span class="w">    </span><span class="nt">meaning</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ncit:C875</span>
+<span class="w">    </span><span class="nt">extensions</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">provenance</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">provenance</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span>
+<span class="w">        </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">agent</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">mwatkins</span>
+<span class="w">          </span><span class="nt">entity</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">pcdc.ProtocolTreatmentModifications.original_agent.Thiotepa</span>
+<span class="w">          </span><span class="nt">type</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">authored</span>
+<span class="w">          </span><span class="nt">method</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">script</span>
+<span class="w">          </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Initializing PCDC Data Model LinkML schema.</span>
+<span class="w">          </span><span class="nt">date</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;20250808&#39;</span>
+<span class="w">    </span><span class="nt">annotations</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">sequence_group</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">sequence_group</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;28010777&#39;</span>
+<span class="w">    </span><span class="nt">comments</span><span class="p">:</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">&#39;&#39;</span>
+<span class="w">  </span><span class="nt">Vinblastine</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">text</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Vinblastine</span>
+<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">A natural alkaloid isolated from the plant Vinca rosea Linn. Vinblastine</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">binds to tubulin and inhibits microtubule formation, resulting in disruption</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">of mitotic spindle assembly and arrest of tumor cells in the M phase of the</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">cell cycle. This agent may also interfere with amino acid, cyclic AMP, and glutathione</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">metabolism; calmodulin-dependent Ca++ -transport ATPase activity; cellular respiration;</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">and nucleic acid and lipid biosynthesis. (NCI04)</span>
+<span class="w">    </span><span class="nt">meaning</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ncit:C930</span>
+<span class="w">    </span><span class="nt">extensions</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">provenance</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">provenance</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span>
+<span class="w">        </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">agent</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">mwatkins</span>
+<span class="w">          </span><span class="nt">entity</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">pcdc.ProtocolTreatmentModifications.original_agent.Vinblastine</span>
+<span class="w">          </span><span class="nt">type</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">authored</span>
+<span class="w">          </span><span class="nt">method</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">script</span>
+<span class="w">          </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Initializing PCDC Data Model LinkML schema.</span>
+<span class="w">          </span><span class="nt">date</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;20250808&#39;</span>
+<span class="w">    </span><span class="nt">annotations</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">sequence_group</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">sequence_group</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;28010777&#39;</span>
+<span class="w">    </span><span class="nt">comments</span><span class="p">:</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">&#39;&#39;</span>
+<span class="w">  </span><span class="nt">Vincristine</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">text</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Vincristine</span>
+<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">A natural alkaloid isolated from the plant Vinca rosea Linn. Vincristine</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">binds irreversibly to microtubules and spindle proteins in S phase of the cell</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">cycle and interferes with the formation of the mitotic spindle, thereby arresting</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">tumor cells in metaphase. This agent also depolymerizes microtubules and may</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">also interfere with amino acid, cyclic AMP, and glutathione metabolism; calmodulin-dependent</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">Ca++ -transport ATPase activity; cellular respiration; and nucleic acid and</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">lipid biosynthesis. (NCI04)</span>
+<span class="w">    </span><span class="nt">meaning</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ncit:C933</span>
+<span class="w">    </span><span class="nt">extensions</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">provenance</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">provenance</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span>
+<span class="w">        </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">agent</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">mwatkins</span>
+<span class="w">          </span><span class="nt">entity</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">pcdc.ProtocolTreatmentModifications.original_agent.Vincristine</span>
+<span class="w">          </span><span class="nt">type</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">authored</span>
+<span class="w">          </span><span class="nt">method</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">script</span>
+<span class="w">          </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Initializing PCDC Data Model LinkML schema.</span>
+<span class="w">          </span><span class="nt">date</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;20250808&#39;</span>
+<span class="w">    </span><span class="nt">annotations</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">sequence_group</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">sequence_group</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;28010777&#39;</span>
+<span class="w">    </span><span class="nt">comments</span><span class="p">:</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">&#39;&#39;</span>
+<span class="w">  </span><span class="nt">Vinorelbine</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">text</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Vinorelbine</span>
+<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">A semisynthetic vinca alkaloid. Vinorelbine binds to tubulin and</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">prevents formation of the mitotic spindle, resulting in the arrest of tumor</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">cell growth in metaphase. This agent may also interfere with amino acid, cyclic</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">AMP. and glutathione metabolism; calmodulin-dependent Ca++ -transport ATPase</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">activity; cellular respiration; and nucleic acid and lipid biosynthesis.</span>
+<span class="w">    </span><span class="nt">meaning</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ncit:C1275</span>
+<span class="w">    </span><span class="nt">extensions</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">provenance</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">provenance</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span>
+<span class="w">        </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">agent</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">mwatkins</span>
+<span class="w">          </span><span class="nt">entity</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">pcdc.ProtocolTreatmentModifications.original_agent.Vinorelbine</span>
+<span class="w">          </span><span class="nt">type</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">authored</span>
+<span class="w">          </span><span class="nt">method</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">script</span>
+<span class="w">          </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Initializing PCDC Data Model LinkML schema.</span>
+<span class="w">          </span><span class="nt">date</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;20250808&#39;</span>
+<span class="w">    </span><span class="nt">annotations</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">sequence_group</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">sequence_group</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;28010777&#39;</span>
+<span class="w">    </span><span class="nt">comments</span><span class="p">:</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">&#39;&#39;</span>
+<span class="w">  </span><span class="nt">Other</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">text</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Other</span>
+<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Different than the one(s) previously specified or mentioned.</span>
+<span class="w">    </span><span class="nt">meaning</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ncit:C17649</span>
+<span class="w">    </span><span class="nt">extensions</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">provenance</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">provenance</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span>
+<span class="w">        </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">agent</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">mwatkins</span>
+<span class="w">          </span><span class="nt">entity</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">pcdc.ProtocolTreatmentModifications.original_agent.Other</span>
+<span class="w">          </span><span class="nt">type</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">authored</span>
+<span class="w">          </span><span class="nt">method</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">script</span>
+<span class="w">          </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Initializing PCDC Data Model LinkML schema.</span>
+<span class="w">          </span><span class="nt">date</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;20250808&#39;</span>
+<span class="w">    </span><span class="nt">annotations</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">sequence_group</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">sequence_group</span>
+<span class="w">        </span><span class="nt">value</span><span class="p">:</span><span class="w"> </span><span class="s">&#39;28010888&#39;</span>
+<span class="w">    </span><span class="nt">comments</span><span class="p">:</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">&#39;&#39;</span>
+</code></pre></div>
+</details>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      <script id="__config" type="application/json">{"base": "..", "features": [], "search": "../assets/javascripts/workers/search.d50fe291.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.50899def.min.js"></script>
+      
+    
+  </body>
+</html>

@@ -1,0 +1,2450 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+      
+      
+      <link rel="icon" href="assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.6.16">
+    
+    
+      
+        <title>PCDC Data Model</title>
+      
+    
+    
+      <link rel="stylesheet" href="assets/stylesheets/main.7e37652d.min.css">
+      
+        
+        <link rel="stylesheet" href="assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="css/custom-style.css">
+    
+    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="light" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#pcdc-data-model" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="." title="PCDC Data Model" class="md-header__button md-logo" aria-label="PCDC Data Model" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            PCDC Data Model
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Home
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="." title="PCDC Data Model" class="md-nav__button md-logo" aria-label="PCDC Data Model" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    PCDC Data Model
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    Home
+    
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="." class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    Home
+    
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#classes" class="md-nav__link">
+    <span class="md-ellipsis">
+      Classes
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#slots" class="md-nav__link">
+    <span class="md-ellipsis">
+      Slots
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#enumerations" class="md-nav__link">
+    <span class="md-ellipsis">
+      Enumerations
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#types" class="md-nav__link">
+    <span class="md-ellipsis">
+      Types
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#subsets" class="md-nav__link">
+    <span class="md-ellipsis">
+      Subsets
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#classes" class="md-nav__link">
+    <span class="md-ellipsis">
+      Classes
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#slots" class="md-nav__link">
+    <span class="md-ellipsis">
+      Slots
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#enumerations" class="md-nav__link">
+    <span class="md-ellipsis">
+      Enumerations
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#types" class="md-nav__link">
+    <span class="md-ellipsis">
+      Types
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#subsets" class="md-nav__link">
+    <span class="md-ellipsis">
+      Subsets
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="pcdc-data-model">PCDC Data Model</h1>
+<p>Each disease consortium associated with the PCDC uses a disease-specific data dictionary as the target schema for their data harmonization efforts. The PCDC data model is the full collection of these consensus data elements.</p>
+<p>URI: https://example.org/pcdc/schema</p>
+<p>Name: pcdc</p>
+<h2 id="classes">Classes</h2>
+<table>
+<thead>
+<tr>
+<th>Class</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="BiopsyAndSurgicalProcedures/">BiopsyAndSurgicalProcedures</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="Biospecimen/">Biospecimen</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="CellularImmunotherapy/">CellularImmunotherapy</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="DataContributorSubject/">DataContributorSubject</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="Diagnosis/">Diagnosis</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="DiseaseCharacteristics/">DiseaseCharacteristics</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="DiseaseSiteAssessment/">DiseaseSiteAssessment</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="FamilyMedicalHistory/">FamilyMedicalHistory</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="FunctionTest/">FunctionTest</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="GeneticAnalysis/">GeneticAnalysis</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="Immunohistochemistry/">Immunohistochemistry</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="LaboratoryTest/">LaboratoryTest</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="Medication/">Medication</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="MinimalResidualDisease/">MinimalResidualDisease</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="OffProtocolTherapyOrStudy/">OffProtocolTherapyOrStudy</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="ProtocolTreatmentModifications/">ProtocolTreatmentModifications</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="ProvenanceEvent/">ProvenanceEvent</a></td>
+<td>A record of provenance activity describing an action on a schema component</td>
+</tr>
+<tr>
+<td><a href="RadiationTherapy/">RadiationTherapy</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="Staging/">Staging</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="StemCellTransplant/">StemCellTransplant</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="StudySubject/">StudySubject</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="SubjectResponse/">SubjectResponse</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="SurvivalCharacteristics/">SurvivalCharacteristics</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="Timing/">Timing</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="TransfusionMedicineProcedure/">TransfusionMedicineProcedure</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="VitalsAndAnthropometrics/">VitalsAndAnthropometrics</a></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="slots">Slots</h2>
+<table>
+<thead>
+<tr>
+<th>Slot</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="activity_method/">activity_method</a></td>
+<td>How the provenance activity was carried out</td>
+</tr>
+<tr>
+<td><a href="activity_type/">activity_type</a></td>
+<td>The kind of provenance activity being reported for this entity</td>
+</tr>
+<tr>
+<td><a href="administration_status/">administration_status</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="age_at_censor_status/">age_at_censor_status</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="age_at_cimt_start/">age_at_cimt_start</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="age_at_course_anc_500/">age_at_course_anc_500</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="age_at_diag_assessment/">age_at_diag_assessment</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="age_at_disease_site_assessment/">age_at_disease_site_assessment</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="age_at_end/">age_at_end</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="age_at_enrollment/">age_at_enrollment</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="age_at_function_test/">age_at_function_test</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="age_at_genetic_analysis/">age_at_genetic_analysis</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="age_at_ihc/">age_at_ihc</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="age_at_lab/">age_at_lab</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="age_at_lkss/">age_at_lkss</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="age_at_measurement/">age_at_measurement</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="age_at_medication_end/">age_at_medication_end</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="age_at_medication_start/">age_at_medication_start</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="age_at_modification/">age_at_modification</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="age_at_mrd_assessment/">age_at_mrd_assessment</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="age_at_procedure/">age_at_procedure</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="age_at_response/">age_at_response</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="age_at_rt_end/">age_at_rt_end</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="age_at_rt_start/">age_at_rt_start</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="age_at_sct/">age_at_sct</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="age_at_staging/">age_at_staging</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="age_at_start/">age_at_start</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="age_at_tmp_start/">age_at_tmp_start</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="age_lost_to_follow_up/">age_lost_to_follow_up</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="age_off/">age_off</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="agent/">agent</a></td>
+<td>The person responsible for the activity</td>
+</tr>
+<tr>
+<td><a href="allele_count/">allele_count</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="allelic_state/">allelic_state</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="alt_status/">alt_status</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="alteration/">alteration</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="alteration_effect/">alteration_effect</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="alteration_region/">alteration_region</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="alteration_type/">alteration_type</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="anc_at_response/">anc_at_response</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="anc_threshold_at_response/">anc_threshold_at_response</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="ann_arbor_mod_ab/">ann_arbor_mod_ab</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="ann_arbor_mod_e/">ann_arbor_mod_e</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="ann_arbor_mod_s/">ann_arbor_mod_s</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="another_study/">another_study</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="biological_analyte/">biological_analyte</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="biopsy_type/">biopsy_type</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="bm_analysis_method_at_response/">bm_analysis_method_at_response</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="bm_pct_blasts_at_response/">bm_pct_blasts_at_response</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="boost/">boost</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="boost_dose/">boost_dose</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="bulk_nodal_aggregate/">bulk_nodal_aggregate</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="bulky_disease/">bulky_disease</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="cascade_testing/">cascade_testing</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="category/">category</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="cause_of_death/">cause_of_death</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="cause_of_death_detail/">cause_of_death_detail</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="cause_of_death_other/">cause_of_death_other</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="cause_of_death_ranking/">cause_of_death_ranking</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="cd34_collect/">cd34_collect</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="cells_in_metaphase/">cells_in_metaphase</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="chromosomal_translocation_partner/">chromosomal_translocation_partner</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="chromosome/">chromosome</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="classification/">classification</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="clonal_status/">clonal_status</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="condition/">condition</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="condition_status/">condition_status</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="conditioning_type/">conditioning_type</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="consortium/">consortium</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="container_type/">container_type</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="copy_number/">copy_number</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="copy_number_status/">copy_number_status</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="course/">course</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="course_timepoint/">course_timepoint</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="cytodifferentiation/">cytodifferentiation</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="data_contributor_id/">data_contributor_id</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="date/">date</a></td>
+<td>The date (YYYYMMDD) when this ProvenanceEvent occurred</td>
+</tr>
+<tr>
+<td><a href="deauville_score/">deauville_score</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="depth/">depth</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="description/">description</a></td>
+<td>Optional free-text description of the ProvenanceEvent</td>
+</tr>
+<tr>
+<td><a href="detection_method/">detection_method</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="diagnosis.md">diagnosis</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="diagnosis_basis/">diagnosis_basis</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="diameter1/">diameter1</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="diameter1_axis/">diameter1_axis</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="diameter1_unit/">diameter1_unit</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="diameter2/">diameter2</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="diameter2_axis/">diameter2_axis</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="diameter2_unit/">diameter2_unit</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="diameter3/">diameter3</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="diameter3_axis/">diameter3_axis</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="diameter3_unit/">diameter3_unit</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="disease_group/">disease_group</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="disease_phase/">disease_phase</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="dna_index/">dna_index</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="dna_index_numeric/">dna_index_numeric</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="donor_relationship/">donor_relationship</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="dose/">dose</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="dose_unit/">dose_unit</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="e_extension_site/">e_extension_site</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="efs_censor_status/">efs_censor_status</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="energy_type/">energy_type</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="enrolled_status/">enrolled_status</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="entity/">entity</a></td>
+<td>The schema element for which this ProvenanceEvent was generated</td>
+</tr>
+<tr>
+<td><a href="ethnicity/">ethnicity</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="exon_number/">exon_number</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="extent/">extent</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="external_ref_id/">external_ref_id</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="external_ref_id_system/">external_ref_id_system</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="fever/">fever</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="gene/">gene</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="gene_fusion_partner/">gene_fusion_partner</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="gene_panel_name/">gene_panel_name</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="gene_panel_size/">gene_panel_size</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="gene_panel_source/">gene_panel_source</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="gene_panel_version/">gene_panel_version</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="genomic_source_class/">genomic_source_class</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="grade/">grade</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="group/">group</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="gts_treatment/">gts_treatment</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="hgvs_accession/">hgvs_accession</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="hgvs_coding/">hgvs_coding</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="hgvs_genomic/">hgvs_genomic</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="hgvs_protein/">hgvs_protein</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="histology_grade/">histology_grade</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="hla_a_result/">hla_a_result</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="hla_b_result/">hla_b_result</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="hla_c_result/">hla_c_result</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="hla_dq_result/">hla_dq_result</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="hla_drb1_result/">hla_drb1_result</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="hla_match/">hla_match</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="honest_broker_subject_id/">honest_broker_subject_id</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="imaging_result/">imaging_result</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="independent_aberrations/">independent_aberrations</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="inheritance_pattern/">inheritance_pattern</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="initial_treatment_category/">initial_treatment_category</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="interim_response/">interim_response</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="invasiveness/">invasiveness</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="iscn/">iscn</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="karyotype_status/">karyotype_status</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="laterality/">laterality</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="lkss/">lkss</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="lkss_with_disease/">lkss_with_disease</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="maf/">maf</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="maf_numeric/">maf_numeric</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="margins/">margins</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="markers/">markers</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="mature_glial_implants/">mature_glial_implants</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="measurement_type/">measurement_type</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="med_ratio/">med_ratio</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="media/">media</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="medication.md">medication</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="method/">method</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="mitotic_rate/">mitotic_rate</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="mki/">mki</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="mlds/">mlds</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="modification/">modification</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="modification_basis/">modification_basis</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="molecular_markers/">molecular_markers</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="morph_code/">morph_code</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="morph_code_system/">morph_code_system</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="mosaicism/">mosaicism</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="mosaicism_percent/">mosaicism_percent</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="mpal/">mpal</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="necrosis/">necrosis</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="necrosis_pct/">necrosis_pct</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="night_sweats/">night_sweats</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="nodal_clinical/">nodal_clinical</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="nodal_pathology/">nodal_pathology</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="nodular_splenic/">nodular_splenic</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="non_protocol_timing/">non_protocol_timing</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="num_fraction/">num_fraction</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="number_doses/">number_doses</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="number_hla/">number_hla</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="number_matches/">number_matches</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="number_nodes/">number_nodes</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="number_nodes_numeric/">number_nodes_numeric</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="number_units/">number_units</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="off_type/">off_type</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="original_agent/">original_agent</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="palpable_nodes/">palpable_nodes</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="parameningeal_extension/">parameningeal_extension</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="parent_submitter_id/">parent_submitter_id</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="parental_status/">parental_status</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="pct_change/">pct_change</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="performance_score/">performance_score</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="pericardial_effusion/">pericardial_effusion</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="platelet_count_at_response/">platelet_count_at_response</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="platelet_threshold_at_response/">platelet_threshold_at_response</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="pleural_effusion/">pleural_effusion</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="pmid_ref/">pmid_ref</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="primary_tumor_submitter_id/">primary_tumor_submitter_id</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="prior_tbi/">prior_tbi</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="procedure_type/">procedure_type</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="product/">product</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="product_type/">product_type</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="protocol_medication/">protocol_medication</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="protocol_procedure/">protocol_procedure</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="protocol_radiation_therapy/">protocol_radiation_therapy</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="protocol_sct/">protocol_sct</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="purpose/">purpose</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="qpet_score/">qpet_score</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="race/">race</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="reason/">reason</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="reason_off/">reason_off</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="relation/">relation</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="reported_significance/">reported_significance</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="response/">response</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="response_category/">response_category</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="response_method/">response_method</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="response_system/">response_system</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="response_system_version/">response_system_version</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="result/">result</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="result_numeric/">result_numeric</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="result_text/">result_text</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="result_unit/">result_unit</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="review_source/">review_source</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="revised_inpc/">revised_inpc</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="risk_group/">risk_group</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="route/">route</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="route_detail/">route_detail</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="sct_type/">sct_type</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="secondary_aml/">secondary_aml</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="sensitivity/">sensitivity</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="seq_method/">seq_method</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="sex/">sex</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="site/">site</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="site_other/">site_other</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="somatic_malignancy_type/">somatic_malignancy_type</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="source_pct/">source_pct</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="source_pct_numeric/">source_pct_numeric</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="specimen/">specimen</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="stage/">stage</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="state/">state</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="status/">status</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="stem_cell_source/">stem_cell_source</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="study_id/">study_id</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="sub_agent/">sub_agent</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="submitter_id/">submitter_id</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="supportive_care_detail/">supportive_care_detail</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="symptoms/">symptoms</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="tam/">tam</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="test/">test</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="threshold_high/">threshold_high</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="threshold_low/">threshold_low</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="time_period_number/">time_period_number</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="time_period_submitter_id/">time_period_submitter_id</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="time_period_type/">time_period_type</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="tnm_finding/">tnm_finding</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="total_chromosomes/">total_chromosomes</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="total_cycles/">total_cycles</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="total_dose_administered/">total_dose_administered</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="total_dose_intended/">total_dose_intended</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="total_dose_unit/">total_dose_unit</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="toxicity_detail/">toxicity_detail</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="toxicity_immune/">toxicity_immune</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="toxicity_infusion/">toxicity_infusion</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="traumatic_tap/">traumatic_tap</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="treatment_arm/">treatment_arm</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="trm_type/">trm_type</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="tumor_size/">tumor_size</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="tumor_submitter_id/">tumor_submitter_id</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="tx_prior_response/">tx_prior_response</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="type/">type</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="vaf_numeric/">vaf_numeric</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="weight_loss/">weight_loss</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="year_at_enrollment/">year_at_enrollment</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="year_at_start/">year_at_start</a></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="enumerations">Enumerations</h2>
+<table>
+<thead>
+<tr>
+<th>Enumeration</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="ActivityMethodEnum/">ActivityMethodEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="ActivityTypeEnum/">ActivityTypeEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="AdministrationStatusEnum/">AdministrationStatusEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="AllelicStateEnum/">AllelicStateEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="AlterationEffectEnum/">AlterationEffectEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="AlterationEnum/">AlterationEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="AlterationRegionEnum/">AlterationRegionEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="AlterationTypeEnum/">AlterationTypeEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="AltStatusEnum/">AltStatusEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="AncThresholdAtResponseEnum/">AncThresholdAtResponseEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="AnnArborModAbEnum/">AnnArborModAbEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="AnnArborModEEnum/">AnnArborModEEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="AnnArborModSEnum/">AnnArborModSEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="AnotherStudyEnum/">AnotherStudyEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="BiologicalAnalyteEnum/">BiologicalAnalyteEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="BiopsyTypeEnum/">BiopsyTypeEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="BmAnalysisMethodAtResponseEnum/">BmAnalysisMethodAtResponseEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="BoostEnum/">BoostEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="BulkNodalAggregateEnum/">BulkNodalAggregateEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="BulkyDiseaseEnum/">BulkyDiseaseEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="CascadeTestingEnum/">CascadeTestingEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="CategoryEnum/">CategoryEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="CauseOfDeathDetailEnum/">CauseOfDeathDetailEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="CauseOfDeathEnum/">CauseOfDeathEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="CauseOfDeathRankingEnum/">CauseOfDeathRankingEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="ChromosomalTranslocationPartnerEnum/">ChromosomalTranslocationPartnerEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="ChromosomeEnum/">ChromosomeEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="ClassificationEnum/">ClassificationEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="ClonalStatusEnum/">ClonalStatusEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="ConditioningTypeEnum/">ConditioningTypeEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="ConditionStatusEnum/">ConditionStatusEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="ConsortiumEnum/">ConsortiumEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="ContainerTypeEnum/">ContainerTypeEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="CopyNumberStatusEnum/">CopyNumberStatusEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="CourseEnum/">CourseEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="CourseTimepointEnum/">CourseTimepointEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="CytodifferentiationEnum/">CytodifferentiationEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="DataContributorIdEnum/">DataContributorIdEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="DeauvilleScoreEnum/">DeauvilleScoreEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="DepthEnum/">DepthEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="DetectionMethodEnum/">DetectionMethodEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="DiagnosisBasisEnum/">DiagnosisBasisEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="DiagnosisEnum/">DiagnosisEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="Diameter1AxisEnum/">Diameter1AxisEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="Diameter1UnitEnum/">Diameter1UnitEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="Diameter2AxisEnum/">Diameter2AxisEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="Diameter2UnitEnum/">Diameter2UnitEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="Diameter3AxisEnum/">Diameter3AxisEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="Diameter3UnitEnum/">Diameter3UnitEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="DiseaseGroupEnum/">DiseaseGroupEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="DiseasePhaseEnum/">DiseasePhaseEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="DnaIndexEnum/">DnaIndexEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="DonorRelationshipEnum/">DonorRelationshipEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="DoseUnitEnum/">DoseUnitEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="EExtensionSiteEnum/">EExtensionSiteEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="EfsCensorStatusEnum/">EfsCensorStatusEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="EnergyTypeEnum/">EnergyTypeEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="EnrolledStatusEnum/">EnrolledStatusEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="EthnicityEnum/">EthnicityEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="ExtentEnum/">ExtentEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="ExternalRefIdSystemEnum/">ExternalRefIdSystemEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="FeverEnum/">FeverEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="GenePanelSizeEnum/">GenePanelSizeEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="GenePanelSourceEnum/">GenePanelSourceEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="GenomicSourceClassEnum/">GenomicSourceClassEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="GradeEnum/">GradeEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="GroupEnum/">GroupEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="GtsTreatmentEnum/">GtsTreatmentEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="HistologyGradeEnum/">HistologyGradeEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="HlaAResultEnum/">HlaAResultEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="HlaBResultEnum/">HlaBResultEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="HlaCResultEnum/">HlaCResultEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="HlaDqResultEnum/">HlaDqResultEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="HlaDrb1ResultEnum/">HlaDrb1ResultEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="HlaMatchEnum/">HlaMatchEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="ImagingResultEnum/">ImagingResultEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="InheritancePatternEnum/">InheritancePatternEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="InitialTreatmentCategoryEnum/">InitialTreatmentCategoryEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="InterimResponseEnum/">InterimResponseEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="InvasivenessEnum/">InvasivenessEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="KaryotypeStatusEnum/">KaryotypeStatusEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="LateralityEnum/">LateralityEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="LkssEnum/">LkssEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="LkssWithDiseaseEnum/">LkssWithDiseaseEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="MafEnum/">MafEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="MarginsEnum/">MarginsEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="MarkersEnum/">MarkersEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="MatureGlialImplantsEnum/">MatureGlialImplantsEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="MeasurementTypeEnum/">MeasurementTypeEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="MediaEnum/">MediaEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="MedicationEnum/">MedicationEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="MethodEnum/">MethodEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="MitoticRateEnum/">MitoticRateEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="MkiEnum/">MkiEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="MldsEnum/">MldsEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="ModificationBasisEnum/">ModificationBasisEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="ModificationEnum/">ModificationEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="MolecularMarkersEnum/">MolecularMarkersEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="MorphCodeSystemEnum/">MorphCodeSystemEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="MosaicismEnum/">MosaicismEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="MpalEnum/">MpalEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="NecrosisEnum/">NecrosisEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="NightSweatsEnum/">NightSweatsEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="NodalClinicalEnum/">NodalClinicalEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="NodalPathologyEnum/">NodalPathologyEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="NodularSplenicEnum/">NodularSplenicEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="NonProtocolTimingEnum/">NonProtocolTimingEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="NumberNodesEnum/">NumberNodesEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="OffTypeEnum/">OffTypeEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="OriginalAgentEnum/">OriginalAgentEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="PalpableNodesEnum/">PalpableNodesEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="ParameningealExtensionEnum/">ParameningealExtensionEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="ParentalStatusEnum/">ParentalStatusEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="PerformanceScoreEnum/">PerformanceScoreEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="PericardialEffusionEnum/">PericardialEffusionEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="PlateletThresholdAtResponseEnum/">PlateletThresholdAtResponseEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="PleuralEffusionEnum/">PleuralEffusionEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="PriorTbiEnum/">PriorTbiEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="ProcedureTypeEnum/">ProcedureTypeEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="ProductEnum/">ProductEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="ProductTypeEnum/">ProductTypeEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="ProtocolMedicationEnum/">ProtocolMedicationEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="ProtocolProcedureEnum/">ProtocolProcedureEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="ProtocolRadiationTherapyEnum/">ProtocolRadiationTherapyEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="ProtocolSctEnum/">ProtocolSctEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="PurposeEnum/">PurposeEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="RaceEnum/">RaceEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="ReasonEnum/">ReasonEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="ReasonOffEnum/">ReasonOffEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="RelationEnum/">RelationEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="ReportedSignificanceEnum/">ReportedSignificanceEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="ResponseCategoryEnum/">ResponseCategoryEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="ResponseEnum/">ResponseEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="ResponseMethodEnum/">ResponseMethodEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="ResponseSystemEnum/">ResponseSystemEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="ResultEnum/">ResultEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="ResultUnitEnum/">ResultUnitEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="ReviewSourceEnum/">ReviewSourceEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="RevisedInpcEnum/">RevisedInpcEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="RiskGroupEnum/">RiskGroupEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="RouteDetailEnum/">RouteDetailEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="RouteEnum/">RouteEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="SctTypeEnum/">SctTypeEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="SecondaryAmlEnum/">SecondaryAmlEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="SeqMethodEnum/">SeqMethodEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="SexEnum/">SexEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="SiteEnum/">SiteEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="SomaticMalignancyTypeEnum/">SomaticMalignancyTypeEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="SourcePctEnum/">SourcePctEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="SpecimenEnum/">SpecimenEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="StageEnum/">StageEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="StateEnum/">StateEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="StatusEnum/">StatusEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="StemCellSourceEnum/">StemCellSourceEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="StudyIdEnum/">StudyIdEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="SubAgentEnum/">SubAgentEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="SupportiveCareDetailEnum/">SupportiveCareDetailEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="SymptomsEnum/">SymptomsEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="TamEnum/">TamEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="TestEnum/">TestEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="TimePeriodTypeEnum/">TimePeriodTypeEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="TnmFindingEnum/">TnmFindingEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="TotalDoseUnitEnum/">TotalDoseUnitEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="ToxicityDetailEnum/">ToxicityDetailEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="ToxicityImmuneEnum/">ToxicityImmuneEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="ToxicityInfusionEnum/">ToxicityInfusionEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="TraumaticTapEnum/">TraumaticTapEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="TreatmentArmEnum/">TreatmentArmEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="TrmTypeEnum/">TrmTypeEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="TumorSizeEnum/">TumorSizeEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="TxPriorResponseEnum/">TxPriorResponseEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="TypeEnum/">TypeEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="WeightLossEnum/">WeightLossEnum</a></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="types">Types</h2>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="Boolean/">Boolean</a></td>
+<td>A binary (true or false) value</td>
+</tr>
+<tr>
+<td><a href="Curie/">Curie</a></td>
+<td>a compact URI</td>
+</tr>
+<tr>
+<td><a href="Date.md">Date</a></td>
+<td>a date (year, month and day) in an idealized calendar</td>
+</tr>
+<tr>
+<td><a href="DateOrDatetime/">DateOrDatetime</a></td>
+<td>Either a date or a datetime</td>
+</tr>
+<tr>
+<td><a href="Datetime/">Datetime</a></td>
+<td>The combination of a date and time</td>
+</tr>
+<tr>
+<td><a href="Decimal/">Decimal</a></td>
+<td>A real number with arbitrary precision that conforms to the xsd:decimal speci...</td>
+</tr>
+<tr>
+<td><a href="Double/">Double</a></td>
+<td>A real number that conforms to the xsd:double specification</td>
+</tr>
+<tr>
+<td><a href="Float/">Float</a></td>
+<td>A real number that conforms to the xsd:float specification</td>
+</tr>
+<tr>
+<td><a href="Integer/">Integer</a></td>
+<td>An integer</td>
+</tr>
+<tr>
+<td><a href="Jsonpath/">Jsonpath</a></td>
+<td>A string encoding a JSON Path</td>
+</tr>
+<tr>
+<td><a href="Jsonpointer/">Jsonpointer</a></td>
+<td>A string encoding a JSON Pointer</td>
+</tr>
+<tr>
+<td><a href="Ncname/">Ncname</a></td>
+<td>Prefix part of CURIE</td>
+</tr>
+<tr>
+<td><a href="Nodeidentifier/">Nodeidentifier</a></td>
+<td>A URI, CURIE or BNODE that represents a node in a model</td>
+</tr>
+<tr>
+<td><a href="Objectidentifier/">Objectidentifier</a></td>
+<td>A URI or CURIE that represents an object in the model</td>
+</tr>
+<tr>
+<td><a href="Sparqlpath/">Sparqlpath</a></td>
+<td>A string encoding a SPARQL Property Path</td>
+</tr>
+<tr>
+<td><a href="String/">String</a></td>
+<td>A character string</td>
+</tr>
+<tr>
+<td><a href="Time/">Time</a></td>
+<td>A time object represents a (local) time of day, independent of any particular...</td>
+</tr>
+<tr>
+<td><a href="Uri/">Uri</a></td>
+<td>a complete URI</td>
+</tr>
+<tr>
+<td><a href="Uriorcurie/">Uriorcurie</a></td>
+<td>a URI or a CURIE</td>
+</tr>
+</tbody>
+</table>
+<h2 id="subsets">Subsets</h2>
+<table>
+<thead>
+<tr>
+<th>Subset</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      <script id="__config" type="application/json">{"base": ".", "features": [], "search": "assets/javascripts/workers/search.d50fe291.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="assets/javascripts/bundle.50899def.min.js"></script>
+      
+    
+  </body>
+</html>

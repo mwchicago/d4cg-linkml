@@ -1,0 +1,11 @@
+table.enum-descriptions td, table.enum-descriptions th {
+    white-space: normal;
+    overflow: visible;
+    text-overflow: clip;
+    max-width: none;
+}
+
+[data-md-color-scheme="light"] {
+  --md-primary-fg-color: #15435f;
+  --md-accent-fg-color: #5b97ac;
+}
