@@ -1,0 +1,107 @@
+
+
+# Slot: maf_numeric 
+
+
+
+URI: [ncit:C173545](http://purl.obolibrary.org/obo/NCIT_C173545)
+Alias: maf_numeric
+
+<!-- no inheritance hierarchy -->
+
+
+
+
+
+## Applicable Classes
+
+| Name | Description | Modifies Slot |
+| --- | --- | --- |
+| [GeneticAnalysis](GeneticAnalysis.md) |  |  no  |
+
+
+
+
+
+
+
+## Properties
+
+* Range: [Decimal](Decimal.md)
+
+* Multivalued: True
+
+
+
+
+
+## Comments
+
+* 
+
+## Identifier and Mapping Information
+
+
+
+
+
+### Annotations
+
+| property | value |
+| --- | --- |
+| sequence_group | 18037000 |
+
+
+
+
+### Schema Source
+
+
+* from schema: https://example.org/pcdc/schema
+
+
+
+
+## Mappings
+
+| Mapping Type | Mapped Value |
+| ---  | ---  |
+| self | ncit:C173545 |
+| native | pcdc:maf_numeric |
+
+
+
+
+## LinkML Source
+
+<details>
+```yaml
+name: maf_numeric
+extensions:
+  provenance:
+    tag: provenance
+    value:
+    - agent: mwatkins
+      entity: pcdc.GeneticAnalysis.maf_numeric
+      type: authored
+      method: script
+      description: Initializing PCDC Data Model LinkML schema.
+      date: '20250808'
+annotations:
+  sequence_group:
+    tag: sequence_group
+    value: '18037000'
+comments:
+- ''
+from_schema: https://example.org/pcdc/schema
+rank: 1000
+slot_uri: ncit:C173545
+alias: maf_numeric
+domain_of:
+- GeneticAnalysis
+range: decimal
+required: false
+multivalued: true
+
+```
+</details>

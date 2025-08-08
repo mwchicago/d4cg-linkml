@@ -1,0 +1,29 @@
+site_name: PCDC Data Model
+theme:
+  name: material
+  palette:
+    scheme: light
+    primary: custom
+    accent: custom
+
+nav:
+  - Home: index.md
+
+extra_css:
+  - css/custom-style.css
+
+plugins:
+  - search
+  - mermaid2:
+      arguments:
+        securityLevel: loose
+
+markdown_extensions:
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:mermaid2.fence_mermaid
+  - pymdownx.tabbed
+  - attr_list
+  - admonition
